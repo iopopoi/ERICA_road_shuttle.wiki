@@ -14,7 +14,7 @@ Welcome to the ERICA_road_shuttle wiki!
 ***
 
 
-# 진행현황<br>
+# 진행현황<br><br>
 **2019.11.12**
 <br>1.프로젝트 생성, 동료 추가
 <br>2.계획서 업데이트
