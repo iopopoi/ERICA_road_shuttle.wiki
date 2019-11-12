@@ -2,7 +2,7 @@ Welcome to the ERICA_road_shuttle wiki!
 <br><br>2019년 11월 12일에 개설된 프로젝트입니다.
 
 ***
-<br># 프로젝트 목표
+# 프로젝트 목표
 
 
 ***
