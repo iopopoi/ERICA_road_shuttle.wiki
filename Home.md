@@ -33,7 +33,7 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>4.timecheck.py에서 주말에 셔틀을 탈 경우에 대한 [처리 추가](https://github.com/iopopoi/ERICA_road_shuttle/commit/90d6c9cd39b9b69e12668a1b63f03ac01b8ca2e9)
 <br>5.[GUI 스크린 관리 클래스](https://github.com/iopopoi/ERICA_road_shuttle/commit/0fa70bfa228eedab7accc7c07956a7fa089c63d3) 생성
 <br>6.분을 00:00 형식으로 바꿔주는 [minute2time.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/8b1d240618ca9a1e500df49e4c94e79874b528aa)함수 추가
-<br>7. 00:01분의 경우 0:1로 리턴하는 버그 발견([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/4))
+<br>7. 00:01분의 경우 0:1로 리턴하는 버그 발견 및 해결([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/4))
 
 **<br>2019.11.18**
 <br>1.shuttle_select.py(timecheck.py)에서 오늘 탈 수 있는 셔틀이 없는 경우 에러 발생([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/5)) 
