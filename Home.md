@@ -24,7 +24,7 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.11.13**
 <br>1.한글깨짐오류 발생 및 해결([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/2))
 <br>2.[project문서](https://github.com/iopopoi/ERICA_road_shuttle/blob/5ed63ce6c524c3a72b59cda29065baa400165f34/doc/project.txt) 작성(프로젝트 내용 및 개발 계획 정리)
-<br>3.블로그 페이지 개설 ( [Step to Accept;](step2a.tistory.com) )  
+<br>3.블로그 페이지 개설 ( [Step to Accept;](https://step2a.tistory.com/) )  
 
 **<br>2019.11.17**
 <br>1.셔틀 시간표 정리(shuttle.txt)
