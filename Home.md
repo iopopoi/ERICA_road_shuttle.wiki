@@ -26,4 +26,8 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>2.project문서 작성(프로젝트 내용 및 개발 계획 정리)
 <br>3.블로그 페이지 개설 ( Step to Accept; )  
 
- 
+**<br>2019.11.17**
+<br>1.셔틀 시간표 정리
+<br>2.현재 시간에서 가까운 셔틀 시간을 찾는 tiemcheck.py 코드 완성
+<br>3.timecheck.py에서 셔틀 시간표 파일을 불러오는데 에러 발생 및 해결(issue 기록)
+<br>4.GUI 스크린 관리 클래스 생성 
