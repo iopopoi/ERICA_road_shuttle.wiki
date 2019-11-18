@@ -27,7 +27,7 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>3.블로그 페이지 개설 ( [Step to Accept;](https://step2a.tistory.com/) )  
 
 **<br>2019.11.17**
-<br>1.셔틀 시간표 정리(shuttle.txt)
+<br>1.셔틀 시간표 정리([shuttlecok_to_subwaystation.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_subwaystation_weekday.txt))
 <br>2.현재 시간에서 가까운 셔틀 시간을 찾는 [timecheck.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/8bfaa5e16011b286aebc7e6080be0b19bfaddc4d) 코드 완성
 <br>3.timecheck.py에서 셔틀 시간표 파일을 불러오는데 에러 발생 및 해결([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/3))
 <br>4.timecheck.py에서 주말에 셔틀을 탈 경우에 대한 [처리 추가](https://github.com/iopopoi/ERICA_road_shuttle/commit/90d6c9cd39b9b69e12668a1b63f03ac01b8ca2e9)
