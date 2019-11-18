@@ -38,6 +38,6 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.11.18**
 <br>1.shuttle_select.py(timecheck.py)에서 오늘 탈 수 있는 셔틀이 없는 경우 에러 발생([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/5)) 
 <br>2.셔틀 시간표 정리
-<br>  - [shuttlecok_to_dom_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekday.txt)
-<br>  - [shuttlecok_to_dom_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekend.txt)
-<br>  -[shuttlecok_to_subwaystation_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_subwaystation_weekend.txt)
+<br>      - [shuttlecok_to_dom_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekday.txt)
+<br>      - [shuttlecok_to_dom_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekend.txt)
+<br>      - [shuttlecok_to_subwaystation_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_subwaystation_weekend.txt)
