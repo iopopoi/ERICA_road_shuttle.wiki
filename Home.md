@@ -44,10 +44,8 @@ Welcome to the ERICA_road_shuttle wiki!
 
 **<br>2019.11.1**
 <br>1.함수 통합 
-<br>      -  [Date.py](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/Date.py):
-<br>        now, deltaminute, deltahour, deltaday, deltaTime, IsWeekend, Tominute, make_time
-<br>      -  [shuttle_select.py ](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttle_select.py):
-<br>        Find_txt_path, shuttle_select
+<br>      -  [Date.py](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/Date.py): now + deltaminute + deltahour + deltaday + deltaTime + IsWeekend + Tominute + make_time
+<br>      -  [shuttle_select.py ](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttle_select.py): Find_txt_path + shuttle_select
 <br>2.셔틀 시간표 추가 및 정리
 <br>      -  [dom_to_shuttlecok_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/timetable/dom_to_shuttlecok_weekday.txt)
 <br>      -  [dom_to_shuttlecok_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/timetable/dom_to_shuttlecok_weekend.txt)
