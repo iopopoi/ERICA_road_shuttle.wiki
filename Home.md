@@ -38,14 +38,14 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.11.18**
 <br>1.shuttle_select.py(timecheck.py)에서 오늘 탈 수 있는 셔틀이 없는 경우 에러 발생([issue기록](https://github.com/iopopoi/ERICA_road_shuttle/issues/5)) 
 <br>2.셔틀 시간표 정리
-<br>      - [shuttlecok_to_dom_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekday.txt)
-<br>      - [shuttlecok_to_dom_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_dom_weekend.txt)
-<br>      - [shuttlecok_to_subwaystation_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttlecok_to_subwaystation_weekend.txt)
+<br>      - [shuttlecok_to_dom_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/4296c7a16c603e5e3b597fe649a2555b69b2d6bf)
+<br>      - [shuttlecok_to_dom_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/4296c7a16c603e5e3b597fe649a2555b69b2d6bf)
+<br>      - [shuttlecok_to_subwaystation_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/bb2384c0ba51ba68d6cc79b207c0dbf3b1acb120)
 
 **<br>2019.11.19**
 <br>1.함수 통합 
-<br>      -  [Date.py](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/Date.py): now + deltaminute + deltahour + deltaday + deltaTime + IsWeekend + Tominute + make_time
-<br>      -  [shuttle_select.py ](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/shuttle_select.py): Find_txt_path + shuttle_select
+<br>      -  [Date.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/0bbf1df13bfbd96e11009e051447db78c0d641a0) : now + deltaminute + deltahour + deltaday + deltaTime + IsWeekend + Tominute + make_time
+<br>      -  [shuttle_select.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/83830d8967033089f13c0ad99ccbcb6f2378374d): Find_txt_path + shuttle_select
 <br>2.셔틀 시간표 추가 및 정리
-<br>      -  [dom_to_shuttlecok_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/timetable/dom_to_shuttlecok_weekday.txt)
-<br>      -  [dom_to_shuttlecok_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/blob/master/code/Time_Check/timetable/dom_to_shuttlecok_weekend.txt)
+<br>      -  [dom_to_shuttlecok_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
+<br>      -  [dom_to_shuttlecok_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
