@@ -43,10 +43,12 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>      - [shuttlecok_to_subwaystation_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/bb2384c0ba51ba68d6cc79b207c0dbf3b1acb120)
 
 **<br>2019.11.19**
-<br>1.함수 통합 
+<br>1. 몇 시간, 몇 분, 몇 일 뒤의 날짜 및 시간을 리턴해주는 deltatime함수 생성
+<br>2. 날짜, 시간, 분을 받아서 지정된 날짜 형식의 데이터를 만들어주는 make_time함수 생성 
+<br>3.시간 관련 함수 통합하여 모듈 생성 
 <br>      -  [Date.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/0bbf1df13bfbd96e11009e051447db78c0d641a0) : now + deltaminute + deltahour + deltaday + deltaTime + IsWeekend + Tominute + make_time
 <br>      -  [shuttle_select.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/83830d8967033089f13c0ad99ccbcb6f2378374d): Find_txt_path + shuttle_select
-<br>2.셔틀 시간표 추가 및 정리
+<br>4.셔틀 시간표 추가 및 정리
 <br>      -  [dom_to_shuttlecok_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
 <br>      -  [dom_to_shuttlecok_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
 
