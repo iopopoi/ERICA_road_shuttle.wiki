@@ -54,5 +54,5 @@ Welcome to the ERICA_road_shuttle wiki!
 
 **<br>2019.11.20**
 <br>1.[shutle_select 함수 수정]( https://github.com/iopopoi/ERICA_road_shuttle/commit/3a51dea33712b503f0aa23608be4130759582514) (당일 셔틀이 모두 떠났을 경우 다음날 셔틀시간표를 탐색)
-<br>2.[main.py] 파일 생성 및 입력 코드 완성(https://github.com/iopopoi/ERICA_road_shuttle/commit/6217a22a74c767f9967c82171d55b7329072193c)
+<br>2.[main.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/6217a22a74c767f9967c82171d55b7329072193c) 파일 생성 및 입력 코드 완성
 <br>3.셔틀 시간표 주말, 평일 분류하여 [텍스트 파일 경로 찾는 코드](https://github.com/iopopoi/ERICA_road_shuttle/commit/669e90fb45bb45edf4822db42062a42851c4c47a) 간소화
