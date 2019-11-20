@@ -49,3 +49,7 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>2.셔틀 시간표 추가 및 정리
 <br>      -  [dom_to_shuttlecok_weekday.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
 <br>      -  [dom_to_shuttlecok_weekend.txt](https://github.com/iopopoi/ERICA_road_shuttle/commit/fbc16140670be24de963cf59b62831f8c3fc19b4)
+
+**<br>2019.11.19**
+<br>1.[shutle_select 함수 수정]( https://github.com/iopopoi/ERICA_road_shuttle/commit/3a51dea33712b503f0aa23608be4130759582514) (당일 셔틀이 모두 떠났을 경우 다음날 셔틀시간표를 탐색)
+
