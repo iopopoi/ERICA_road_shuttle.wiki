@@ -60,4 +60,4 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.11.22**
 <br>1.개발환경 윈도우에서 wsl로 변경
 <br>2.vscode와 wsl연동
-<br>3.학교 건물 사진 업로드
+<br>3.[캠퍼스 지도](https://github.com/iopopoi/ERICA_road_shuttle/commit/a356160a711024f0e261c3a28da56adc1a2ccade?short_path=89ad597#diff-89ad5975837f10809553e6e7b9094fce) 업로드
