@@ -64,9 +64,14 @@ Welcome to the ERICA_road_shuttle wiki!
 
 **<br>2019.11.26**
 <br>1.캠퍼스 이미지에 건물 및 지름길 포함 교차점 표시한 [이미지](https://github.com/iopopoi/ERICA_road_shuttle/commit/8de01a51cb12931cad91fdb06ee774ee918ea6d7?short_path=661a6f2#diff-661a6f2edb84249dc6856663b902aa03) 업로드
-<br>2.각 인접한 경로의 도보시간 문서로 정리
-<br>3.이미지를 이용한 GUI의 한계로 인해 지도를 화면에 띄울 수 있는 다른 방법 조사
+<br>2.이미지를 이용한 GUI의 한계로 인해 지도를 화면에 띄울 수 있는 다른 방법 조사
 
 **<br>2019.11.29**
-<br>1.이미지 대신 위도와 경도를 기준으로 서버에서 지도를 불러올 수 있는 folium 모듈 설치
-<br>2.각 인접한 경로의 도보시간 파이썬 리스트로 구현
+<br>1.각 인접한 경로의 도보시간 이미지에 추가하여 [업로드](https://github.com/iopopoi/ERICA_road_shuttle/commit/2cf5e16baa6ab95bdfeba9588b5f1395d9d0bd26?short_path=c136c79#diff-c136c79a3edc814df2d56be088f75cf1)
+<br>2.도보시간 파이썬 리스트에 저장하여 [업로드](https://github.com/iopopoi/ERICA_road_shuttle/commit/1bcd08c20c040bfd6b60d2d5698baad7f5ebeaad)
+<br>3.이미지 대신 위도와 경도를 기준으로 서버에서 지도를 불러올 수 있는 folium 모듈, 아나콘다, 주피터 노트북 설치
+
+**<br>2019.11.30**
+<br>1.변경된 GUI개발 계획 정리한 문서 [업로드](https://github.com/iopopoi/ERICA_road_shuttle/commit/a7c0d336f189afe451c719dd8787eca05fc78696)
+<br>2.건물의 위도와 경도 데이터 수집하여 파이썬 딕셔너리에 [저장](https://github.com/iopopoi/ERICA_road_shuttle/commit/de3c7dfee5646eaeb7d9577c9359d793967036fc)
+<br>3.folium 모듈의 기능 [테스트](https://github.com/iopopoi/ERICA_road_shuttle/commit/3688fc993a8adcb5d34c71c8d67850f489259df5)
