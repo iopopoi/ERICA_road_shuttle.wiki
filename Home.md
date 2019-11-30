@@ -61,3 +61,12 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>1.개발환경 윈도우에서 wsl로 변경
 <br>2.vscode와 wsl연동
 <br>3.[캠퍼스 지도](https://github.com/iopopoi/ERICA_road_shuttle/commit/a356160a711024f0e261c3a28da56adc1a2ccade?short_path=89ad597#diff-89ad5975837f10809553e6e7b9094fce) 업로드
+
+**<br>2019.11.26**
+<br>1.캠퍼스 이미지에 건물 및 지름길 포함 교차점 표시한 [이미지](https://github.com/iopopoi/ERICA_road_shuttle/commit/8de01a51cb12931cad91fdb06ee774ee918ea6d7?short_path=661a6f2#diff-661a6f2edb84249dc6856663b902aa03) 업로드
+<br>2.각 인접한 경로의 도보시간 문서로 정리
+<br>3.이미지를 이용한 GUI의 한계로 인해 지도를 화면에 띄울 수 있는 다른 방법 조사
+
+**<br>2019.11.29**
+<br>1.이미지 대신 위도와 경도를 기준으로 서버에서 지도를 불러올 수 있는 folium 모듈 설치
+<br>2.각 인접한 경로의 도보시간 파이썬 리스트로 구현
