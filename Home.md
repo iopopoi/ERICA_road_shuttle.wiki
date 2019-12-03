@@ -75,3 +75,8 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>1.변경된 GUI개발 계획 정리한 문서 [업로드](https://github.com/iopopoi/ERICA_road_shuttle/commit/a7c0d336f189afe451c719dd8787eca05fc78696)
 <br>2.건물의 위도와 경도 데이터 수집하여 파이썬 딕셔너리에 [저장](https://github.com/iopopoi/ERICA_road_shuttle/commit/de3c7dfee5646eaeb7d9577c9359d793967036fc)
 <br>3.folium 모듈의 기능 [테스트](https://github.com/iopopoi/ERICA_road_shuttle/commit/3688fc993a8adcb5d34c71c8d67850f489259df5)
+
+**<br>2019.12.02**
+<br>1. folium 모듈로 불러온 맵을 저장한 html 페이지를 PyQt5로 열때, QtWebEngineProcess.exe를 찾을 수 없다는 오류 발생<[issue](https://github.com/iopopoi/ERICA_road_shuttle/issues/9)> 
+<br>2. PyQt5를 대체할 방법을 조사. folium 모듈의 plugin 중 Search 모듈 발견
+<br>3. folium Search 모듈로 캠퍼스 내 건물들의 위치를 검색할 수 있는 검색창 구현[<commit 보기>](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06) 
