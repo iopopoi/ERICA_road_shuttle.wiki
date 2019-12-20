@@ -82,8 +82,15 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>3. folium Search 모듈로 캠퍼스 내 건물들의 위치를 검색할 수 있는 검색창 구현[<commit 보기>](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06) 
 
 **<br>2019.12.03**
-<br>1. [folium_search_spot.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06)에 장소 검색 기능을 추가함
+<br>1. [folium_search_spot.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06)에 장소 검색 기능 추가
 
-**<br>2019.12.03**
+**<br>2019.12.04**
 <br>1. folium 모듈의 맵에 [마커 팝업](https://github.com/iopopoi/ERICA_road_shuttle/commit/d6fe1d0b906f15530f826ee35c43bf360446a960) 기능 추가]
 <br>2.다익스트라를 이용한 [최단 거리 탐색기능](https://github.com/iopopoi/ERICA_road_shuttle/commit/c43e967ed36d08b28b83b1191b828231f2692dba)추가
+
+**<br>2019.12.06**
+<br>1.Dijkstra.py의 최단 거리 탐색에 [셔틀이동](https://github.com/iopopoi/ERICA_road_shuttle/commit/75c2a2c82752fd88c884e6adff1c369c85edb6d5) 추가
+
+**<br>2019.12.09**
+<br>1.GUI 구현 모듈 변경(PyQt5 -> [tkinter](https://github.com/iopopoi/ERICA_road_shuttle/commit/0a41649f292f00e48437005de567e1a4ab2bb717))
+<br>2.[셔틀 이동 경로](https://github.com/iopopoi/ERICA_road_shuttle/commit/f1d28b27347435720a1e70b68c62162a622313ee) 추가
