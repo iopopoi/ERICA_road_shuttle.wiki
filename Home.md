@@ -100,3 +100,21 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.12.08**
 <br>1.[GUI](https://github.com/iopopoi/ERICA_road_shuttle/commit/2b4d423bf0b367575ca70eff06a806dd6373607c)창 생성
 <br>2.GUI에서 [웹페이지](https://github.com/iopopoi/ERICA_road_shuttle/commit/bc2b3b8fd5e153540e21549a53d45bea770a0515)를 띄울 수 있도록 수정
+
+**<br>2019.12.11**
+<br>1.출,도착지 선택 [콤보박스](https://github.com/iopopoi/ERICA_road_shuttle/commit/43a9db9f7c7928ba1c510e42dbdbfa0e5df07ed0) 추가
+<br>2.[셔틀 시간표](https://github.com/iopopoi/ERICA_road_shuttle/commit/5fe5598397b4f20f4108e19d0c7874ee183a3bea) 추가
+
+**<br>2019.12.12**
+<br>1.[경로확인버튼](https://github.com/iopopoi/ERICA_road_shuttle/commit/8fa42b6874617caa56b924374a69544eed658420)추가
+
+**<br>2019.12.13**
+<br>1.경로 표시 방법 변경 ( [실선->점선](https://github.com/iopopoi/ERICA_road_shuttle/commit/2e8e5861d540776d36a6bf9e29c28dffa67a9942) )
+
+**<br>2019.12.14**
+<br>1.[건물 정보추가](https://github.com/iopopoi/ERICA_road_shuttle/commit/5a43263fc60fe52eafc9e0cbc82bad148d922750)
+<br>2.지도의 처음 [로딩 위치 변경](https://github.com/iopopoi/ERICA_road_shuttle/commit/3e30c4b4fa34e7b0cd77f2e2f851a8b02614b08a)
+
+**<br>2019.12.20**
+<br>1.[셔틀이동 경로 추가](https://github.com/iopopoi/ERICA_road_shuttle/commit/59695c6324b0457b8bf8741e493f0c8783afaaee)
+<br>2.[README.md](https://github.com/iopopoi/ERICA_road_shuttle/commit/b21674a1e4eb47aede1babe3ae069faf8f1e8839) 수정
