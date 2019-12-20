@@ -91,6 +91,12 @@ Welcome to the ERICA_road_shuttle wiki!
 **<br>2019.12.06**
 <br>1.Dijkstra.py의 최단 거리 탐색에 [셔틀이동](https://github.com/iopopoi/ERICA_road_shuttle/commit/75c2a2c82752fd88c884e6adff1c369c85edb6d5) 추가
 
-**<br>2019.12.09**
+**<br>2019.12.07**
 <br>1.GUI 구현 모듈 변경(PyQt5 -> [tkinter](https://github.com/iopopoi/ERICA_road_shuttle/commit/0a41649f292f00e48437005de567e1a4ab2bb717))
 <br>2.[셔틀 이동 경로](https://github.com/iopopoi/ERICA_road_shuttle/commit/f1d28b27347435720a1e70b68c62162a622313ee) 추가
+<br>3.지도에 [이동경로](https://github.com/iopopoi/ERICA_road_shuttle/commit/fdd26db0f49c933dd3a88167bf4a4c58307b131e)를 알려주는 기능 추가
+<br>4.출,도착지[ 마커](https://github.com/iopopoi/ERICA_road_shuttle/commits/master?after=b21674a1e4eb47aede1babe3ae069faf8f1e8839+34) 추가
+
+**<br>2019.12.08**
+<br>1.[GUI](https://github.com/iopopoi/ERICA_road_shuttle/commit/2b4d423bf0b367575ca70eff06a806dd6373607c)창 생성
+<br>2.GUI에서 [웹페이지](https://github.com/iopopoi/ERICA_road_shuttle/commit/bc2b3b8fd5e153540e21549a53d45bea770a0515)를 띄울 수 있도록 수정
