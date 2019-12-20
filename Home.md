@@ -80,3 +80,10 @@ Welcome to the ERICA_road_shuttle wiki!
 <br>1. folium 모듈로 불러온 맵을 저장한 html 페이지를 PyQt5로 열때, QtWebEngineProcess.exe를 찾을 수 없다는 오류 발생<[issue](https://github.com/iopopoi/ERICA_road_shuttle/issues/9)> 
 <br>2. PyQt5를 대체할 방법을 조사. folium 모듈의 plugin 중 Search 모듈 발견
 <br>3. folium Search 모듈로 캠퍼스 내 건물들의 위치를 검색할 수 있는 검색창 구현[<commit 보기>](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06) 
+
+**<br>2019.12.03**
+<br>1. [folium_search_spot.py](https://github.com/iopopoi/ERICA_road_shuttle/commit/21942c35c5eea2d3f0ea30bb54ae38934d8f5a06)에 장소 검색 기능을 추가함
+
+**<br>2019.12.03**
+<br>1. folium 모듈의 맵에 [마커 팝업](https://github.com/iopopoi/ERICA_road_shuttle/commit/d6fe1d0b906f15530f826ee35c43bf360446a960) 기능 추가]
+<br>2.다익스트라를 이용한 [최단 거리 탐색기능](https://github.com/iopopoi/ERICA_road_shuttle/commit/c43e967ed36d08b28b83b1191b828231f2692dba)추가
